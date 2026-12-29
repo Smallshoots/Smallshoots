@@ -7,7 +7,8 @@
   <a href="mailto:smallshoots12670@gmail.com">smallshoots12670@gmail.com</a>
 </p>
 
-Hi, I’m Di. I go by **Smallshoots** here. If you look closely at the desk above, you’ll spot my username growing in a pot.
+Hi, I’m Di. I go by **Smallshoots** or **さなえ（Sanae）** here. Nice to meet you every time.
+If you look closely at the desk above, you’ll spot my username growing in a pot.
 
 When I read a machine learning paper, I tend to linger over the sentence where the authors explain how they split the data. Sometimes that one line raises more questions for me than the entire results table.
 
@@ -20,7 +21,7 @@ My main focus is the reliability of model selection. I study grouped cross-valid
 I’m interested in how well activity recognition models generalize to new people and devices. In video, I focus on temporal action segmentation, where the goal is to identify what someone is doing and when each action begins and ends.
 
 **Natural language processing**  
-I study over-inference in multi-turn Chinese dialogue. I’m curious about the line between using context to understand someone and making assumptions about them that the conversation doesn’t support.
+I study over-inference in dialogue. I’m curious about the line between using context to understand someone and making assumptions about them that the conversation doesn’t support.
 
 ## In my research notebook
 
